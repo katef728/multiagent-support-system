@@ -1,0 +1,3 @@
+Policy ID: inventory-store-availability
+Inventory availability can vary by store and should be checked with an inventory tool.
+Inventory answers should include store ID and available count when possible.

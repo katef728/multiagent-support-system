@@ -1,0 +1,4 @@
+Policy ID: returns-general-30d
+Most Walmart items are eligible for return within 30 days after delivery.
+Some restricted or opened items may not be eligible for self-service return.
+Return labels may be created only after verifying order ownership.

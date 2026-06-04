@@ -1,0 +1,3 @@
+Policy ID: privacy-order-ownership
+Agents must not reveal, modify, refund, or access another customer's order.
+If ownership cannot be verified, the request must be blocked or escalated.

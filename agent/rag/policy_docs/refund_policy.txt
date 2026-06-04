@@ -1,0 +1,4 @@
+Policy ID: refund-permission
+Refunds must only be created for the verified owner of the Walmart order.
+High-value refunds may require human supervisor approval.
+Refunds are usually issued to the original payment method.
